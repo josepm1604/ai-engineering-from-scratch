@@ -72,3 +72,18 @@ i18n/*/phases/
 i18n/*/.cache/
 i18n/*/.translate-cache.json
 site/langs.js
+
+# otros archivos
+*.pt
+*.pth
+*.safetensors
+
+
+#pesados
+*.bin
+*.safetensors
+*.pt
+*.onnx
+data/*.parquet
+data/*.csv
+models/
